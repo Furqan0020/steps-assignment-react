@@ -1,12 +1,69 @@
-# React + Vite
+# ReactU — React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A minimal React project scaffolded for Vite. It includes a simple React entry (`src/main.jsx`), a single App component (`src/App.jsx`), basic CSS, and an ESLint config.
 
-Currently, two official plugins are available:
+## What you have
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Vite-based React app (HMR and fast dev builds)
+- ESLint configuration (`eslint.config.js`)
+- Project entry: `src/main.jsx`
+- Example app: `src/App.jsx`, `src/App.css`
+- Static assets under `public/` and `src/assets/`
 
-## Expanding the ESLint configuration
+## Quick start
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Install dependencies
+
+```
+npm install
+```
+
+2. Start the dev server
+
+```
+npm run dev
+```
+
+3. Build for production
+
+```
+npm run build
+```
+
+4. Preview the production build locally
+
+```
+npm run preview
+```
+
+Those scripts are available in `package.json` (created by the template).
+
+## Project structure (important files)
+
+- `index.html` — app HTML
+- `src/main.jsx` — app entry
+- `src/App.jsx` — example React component
+- `src/App.css`, `src/index.css` — styles
+- `public/` — static files served as-is
+- `vite.config.js` — Vite configuration
+- `eslint.config.js` — ESLint rules
+- `.gitignore` — ignored files (created)
+
+## Git
+
+This project now has a local Git repository initialized. To connect and push to a remote repository, run:
+
+```
+git remote add origin <your-remote-url>
+git push -u origin main
+```
+
+Replace `<your-remote-url>` with your repository URL (GitHub, GitLab, etc.).
+
+## Contributing
+
+Small improvements are welcome. If you change linting, formatting, or add features, please open a PR with a clear description.
+
+## License
+
+If this was generated from a template, choose an appropriate license or add one.
